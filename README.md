@@ -1,11 +1,5 @@
 # EventHive — Event Booking Database
 
-## Submission Links
-
-- **GitHub Repository:** https://github.com/muniralways/B8A3.git
-- **ERD:** https://drawsql.app/teams/monir-2/diagrams/b8a3-database-design
-- **Viva Video:** https://drive.google.com/drive/folders/1bp7myFrIpx_835qjKvZxZtNGGHuyKiPG?usp=sharing
-
 ---
 
 ## Project Overview
